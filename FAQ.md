@@ -7,7 +7,7 @@
 
 ## 下载时应该选择哪个文件？
 
-选择发行页附件中的 `OctoPet-v1.0.0-beta.1-Windows-x64.zip`。
+选择发行页附件中的 `OctoPet-v1.0.0-beta.2-Windows-x64.zip`。
 GitHub 自动生成的 `Source code (zip)` 或 `Source code (tar.gz)` 只是这个说明仓库的快照，不是桌宠程序。
 `.sha256` 是校验文件，不是启动程序。
 
